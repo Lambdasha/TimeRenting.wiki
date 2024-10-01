@@ -8,6 +8,8 @@ This wiki will serve as a guide for the development, features, and ongoing impro
 Unemployment and Underemployment: Many individuals struggle to find traditional employment or may be underemployed. TimeRenting offers an alternative by allowing people to create their own opportunities, tapping into the gig economy and enabling them to earn income based on their availability and skills.
 
 ## Why this
+Unemployment and Underemployment: Many individuals struggle to find traditional employment or may be underemployed. TimeRenting offers an alternative by allowing people to create their own opportunities, tapping into the gig economy and enabling them to earn income based on their availability and skills.
+
 Work-Life Balance: The increasing pressure to maintain a work-life balance is a significant concern for many. TimeRenting provides a way for people to delegate tasks and responsibilities, allowing them to focus on what matters most—whether it’s spending quality time with family, pursuing hobbies, or taking care of personal well-being.
 
 Accessibility of Services: Many people face barriers in accessing essential services, whether due to geographical location or financial constraints. TimeRenting democratizes access to services by connecting individuals with local providers who can meet their needs at an affordable rate.
