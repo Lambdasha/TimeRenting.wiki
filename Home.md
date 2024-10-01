@@ -54,8 +54,7 @@ Users can rate and review service providers based on professionalism, timeliness
 In-platform messaging for communication between customers and providers before booking services.
 
 ## Technology Stack
-Front-End
-Mobile App: Swift for iOS.
+
 1.Swift
 Overview: Swift is a modern programming language developed by Apple for iOS, macOS, watchOS, and tvOS applications. It is known for its safety, performance, and expressiveness, making it a preferred choice for mobile app development.
 Role in the Project: Swift serves as the primary programming language for the TimeRenting app, enabling the implementation of the app's core features, user interface, and business logic. Its strong typing and memory management capabilities help ensure a reliable and efficient application.
