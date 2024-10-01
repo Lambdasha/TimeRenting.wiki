@@ -55,18 +55,26 @@ In-platform messaging for communication between customers and providers before b
 
 ## Technology Stack
 Front-End
-Mobile App: Swift for iOS and Kotlin for Android.
-Web App: React.js or Angular.js for the web interface.
+Mobile App: Swift for iOS.
+1.Swift
+Overview: Swift is a modern programming language developed by Apple for iOS, macOS, watchOS, and tvOS applications. It is known for its safety, performance, and expressiveness, making it a preferred choice for mobile app development.
+Role in the Project: Swift serves as the primary programming language for the TimeRenting app, enabling the implementation of the app's core features, user interface, and business logic. Its strong typing and memory management capabilities help ensure a reliable and efficient application.
 
-Back-End
-Server-Side: Node.js or Django for handling server-side logic.
-Database: PostgreSQL, MySQL, or MongoDB for storing data.
+2. SwiftUI
+Overview: SwiftUI is a declarative framework for building user interfaces across all Apple platforms. It allows developers to create intuitive and responsive UIs using less code.
+Role in the Project: The TimeRenting app uses SwiftUI to design the user interface, leveraging its powerful components to create a seamless and interactive experience. SwiftUI's ability to dynamically update the UI based on data changes enhances the app's responsiveness and user engagement.
 
-Payment System
-Payment Gateways: Stripe or PayPal for secure payments.
+3. Combine
+Overview: Combine is a framework introduced by Apple for handling asynchronous events and managing data flow. It provides a declarative Swift API for processing values over time.
+Role in the Project: Combine is utilized to manage state changes and data flow within the app, particularly in conjunction with the AuthViewModel. It allows for efficient updates to the UI in response to user interactions, such as signing up or logging in.
 
-Cloud Hosting
-AWS, Google Cloud, or Azure to host the application and ensure scalability.
+4. Core Data
+Overview: Core Data is Apple’s framework for managing an object graph and persisting data. It provides an efficient way to store and retrieve data within iOS applications.
+Role in the Project: Core Data can be integrated into TimeRenting for storing user profiles and service listings persistently. This ensures that user data is retained even after the app is closed, providing a more personalized experience when users return to the app.
+
+5. NavigationView
+Overview: NavigationView is a SwiftUI component that enables the creation of navigation-based interfaces, allowing users to move between different views in a hierarchical manner.
+Role in the Project: TimeRenting employs NavigationView to facilitate seamless transitions between different sections of the app, such as the sign-up, login, and profile views. This enhances user experience by providing an intuitive way to navigate through the application.
 
 ## Roadmap
 ### Phase 1: Initial Planning
