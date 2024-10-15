@@ -47,6 +47,9 @@ Language teaching
 ### Payment Integration
 Secure payment gateways (e.g., ApplePay, PayPal) will be used for handling transactions between customers and service providers.
 
+### Shared Time Economy Platform
+The core idea is to create a platform where users trade their time and skills rather than exchanging money. This barter-based system encourages community engagement, fosters trust, and allows people to access services they need even if they lack disposable income.
+
 ### Ratings and Reviews
 Users can rate and review service providers based on professionalism, timeliness, and service quality. Service providers will also be able to rate customers.
 
