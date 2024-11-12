@@ -56,6 +56,35 @@ Users can rate and review service providers based on professionalism, timeliness
 ### Communication System
 In-platform messaging for communication between customers and providers before booking services.
 
+## Project backlog
+###Epic 1: User Authentication
+Sign-Up Functionality
+Login Functionality
+Profile Management
+###Epic 2: Time Renting System
+Create Service Offerings
+Search for Services
+Service Booking
+Booking Management
+###Epic 3: Payment System
+Payment Integration
+Payment History
+###Epic 4: Ratings and Reviews
+Service Rating
+View Ratings and Reviews
+###Epic 5: Messaging System
+Messaging Other Users
+Inbox Management
+###Epic 6: User Dashboard and Home Page
+Dashboard Overview
+Home Page Feed
+###Epic 7: Notification System
+Booking Confirmation Notifications
+Service Availability Notifications
+###Epic 8: Location Services
+Service Location
+
+
 ## Technology Stack
 
 ### Swift
