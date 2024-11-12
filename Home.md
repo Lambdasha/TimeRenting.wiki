@@ -56,61 +56,33 @@ Users can rate and review service providers based on professionalism, timeliness
 ### Communication System
 In-platform messaging for communication between customers and providers before booking services.
 
-## Project backlog
-### Epic 1: User Authentication
-Sign-Up Functionality
-Login Functionality
-Profile Management
-### Epic 2: Time Renting System
-Create Service Offerings
-Search for Services
-Service Booking
-Booking Management
-### Epic 3: Payment System
-Payment Integration
-Payment History
-### Epic 4: Ratings and Reviews
-Service Rating
-View Ratings and Reviews
-### Epic 5: Messaging System
-Messaging Other Users
-Inbox Management
-### Epic 6: User Dashboard and Home Page
-Dashboard Overview
-Home Page Feed
-### Epic 7: Notification System
-Booking Confirmation Notifications
-Service Availability Notifications
-### Epic 8: Location Services
-Service Location
+
 
 
 ## Technology Stack
 
-### Swift
-Overview: Swift is a modern programming language developed by Apple for iOS, macOS, watchOS, and tvOS applications. It is known for its safety, performance, and expressiveness, making it a preferred choice for mobile app development.
+### Frontend: Swift and SwiftUI
 
-Role in the Project: Swift serves as the primary programming language for the TimeRenting app, enabling the implementation of the app's core features, user interface, and business logic. Its strong typing and memory management capabilities help ensure a reliable and efficient application.
+* Swift provides the foundation for app logic and functionality, enabling developers to write clean, efficient, and safe code. Its type safety and performance optimizations make it suitable for both simple and complex applications.
+* SwiftUI allows for a declarative approach to UI design, where developers can define the interface in a more intuitive way. This framework uses a reactive programming model, enabling the UI to automatically update in response to changes in data.
 
-### SwiftUI
-Overview: SwiftUI is a declarative framework for building user interfaces across all Apple platforms. It allows developers to create intuitive and responsive UIs using less code.
+### State Management
+* Combine Framework: The Combine framework is employed for state management, allowing for the handling of asynchronous events and the management of data flows between UI components.
 
-Role in the Project: The TimeRenting app uses SwiftUI to design the user interface, leveraging its powerful components to create a seamless and interactive experience. SwiftUI's ability to dynamically update the UI based on data changes enhances the app's responsiveness and user engagement.
+### Data Persistence
 
-### Combine
-Overview: Combine is a framework introduced by Apple for handling asynchronous events and managing data flow. It provides a declarative Swift API for processing values over time.
+* Core Data: For data persistence, the app utilizes Core Data, Apple's framework for managing local data storage and offline capabilities.
+* Local Data Storage: Core Data provides a robust way to store user data locally on the device, which is essential for applications that require offline access to data.
+* Tracking User Transactions: The app employs Core Data to manage and track user transactions, including time credits earned and spent, service records, and user profiles.
+* Time-Credit Balances: Core Data also helps in maintaining the user's time-credit balances, ensuring that users can easily view and manage their credits for various services.
 
-Role in the Project: Combine is utilized to manage state changes and data flow within the app, particularly in conjunction with the AuthViewModel. It allows for efficient updates to the UI in response to user interactions, such as signing up or logging in.
+### Navigation
 
-### Core Data
-Overview: Core Data is Apple’s framework for managing an object graph and persisting data. It provides an efficient way to store and retrieve data within iOS applications.
+* NavigationView: The app uses NavigationView to manage seamless user navigation and UI transitions across different screens.
+* Seamless Navigation: NavigationView provides a built-in navigation structure that allows users to move between different views and screens within the app effortlessly.
+* UI Transitions: NavigationView handles transitions and back navigation, ensuring that users can easily return to previous screens.
+* Hierarchical Navigation: The navigation structure supports hierarchical navigation patterns, which are common in many applications.
 
-Role in the Project: Core Data can be integrated into TimeRenting for storing user profiles and service listings persistently. This ensures that user data is retained even after the app is closed, providing a more personalized experience when users return to the app.
-
-### NavigationView
-Overview: NavigationView is a SwiftUI component that enables the creation of navigation-based interfaces, allowing users to move between different views in a hierarchical manner.
-
-Role in the Project: TimeRenting employs NavigationView to facilitate seamless transitions between different sections of the app, such as the sign-up, login, and profile views. This enhances user experience by providing an intuitive way to navigate through the application.
 
 ## Roadmap
 ### Phase 1: Initial Planning
