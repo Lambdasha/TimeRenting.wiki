@@ -1,102 +1,92 @@
-Welcome to the TimeRenting wiki!
-
-# Time renting platform wiki
+# TimeRenting Platform Wiki
 
 ## Overview
-The Time-Renting Platform is designed to allow individuals to offer and rent their time for services such as babysitting, teaching languages, tutoring, and other freelance activities. The platform facilitates easy, secure transactions between service providers and customers while promoting trust and transparency.
-This wiki will serve as a guide for the development, features, and ongoing improvement of the platform.
-Unemployment and Underemployment: Many individuals struggle to find traditional employment or may be underemployed. TimeRenting offers an alternative by allowing people to create their own opportunities, tapping into the gig economy and enabling them to earn income based on their availability and skills.
+The TimeRenting Platform allows individuals to offer and rent their time for services such as babysitting, tutoring, language teaching, and other freelance activities. The platform ensures easy and secure transactions between service providers and customers, fostering trust and transparency.
 
-## Why this
-Unemployment and Underemployment: Many individuals struggle to find traditional employment or may be underemployed. TimeRenting offers an alternative by allowing people to create their own opportunities, tapping into the gig economy and enabling them to earn income based on their availability and skills.
+With the growing need for flexible work arrangements and alternative income streams, TimeRenting taps into the gig economy by enabling people to monetize their time and skills on their terms. Additionally, the platform promotes work-life balance by allowing users to delegate tasks and responsibilities, fostering more meaningful interactions, and combating social isolation by encouraging in-person services.
 
-Work-Life Balance: The increasing pressure to maintain a work-life balance is a significant concern for many. TimeRenting provides a way for people to delegate tasks and responsibilities, allowing them to focus on what matters most—whether it’s spending quality time with family, pursuing hobbies, or taking care of personal well-being.
+## Why This
+### Unemployment and Underemployment
+Many individuals struggle to find traditional employment or face underemployment. TimeRenting provides an alternative by allowing people to create their own opportunities, tapping into the gig economy and empowering them to earn income based on their availability and skill set.
 
-Accessibility of Services: Many people face barriers in accessing essential services, whether due to geographical location or financial constraints. TimeRenting democratizes access to services by connecting individuals with local providers who can meet their needs at an affordable rate.
+### Work-Life Balance
+TimeRenting helps users achieve a better work-life balance by offering a platform where tasks can be delegated to skilled service providers, freeing up time for personal well-being, family, or hobbies.
 
-Social Isolation: In an age of digital communication, many individuals experience social isolation. By encouraging face-to-face interactions and service exchanges, TimeRenting helps combat loneliness and promotes social engagement within communities.
+### Accessibility of Services
+Barriers to accessing essential services, such as financial constraints or geographic limitations, are mitigated through TimeRenting, which connects local service providers with those in need at affordable rates.
+
+### Social Isolation
+In a digital age where communication often takes place remotely, TimeRenting promotes social engagement by encouraging face-to-face interactions. Users can form stronger connections within their communities.
 
 ## Objectives
-The primary objectives of the platform are:
-
-Creating Opportunities: Empower individuals to monetize their skills and time in flexible ways.
-Facilitating Connections: Enable users to connect with a wide range of skilled service providers.
-Securing Transactions: Ensure secure payments and bookings between customers and service providers.
-Transparency: Provide a feedback system through which users can rate and review service providers and customers.
+The platform’s primary objectives are:
+1. **Creating Opportunities**: Empower users to monetize their time and skills flexibly.
+2. **Facilitating Connections**: Enable seamless interaction between service providers and customers.
+3. **Securing Transactions**: Offer safe and reliable booking systems using a time credit system.
+4. **Transparency**: Provide a reliable feedback mechanism through ratings and reviews.
 
 ## Features
 
 ### User Profiles
-Both customers and service providers will have profiles that include:
-Personal details (optional public)
-Skills or services offered
-Ratings and reviews
-Pricing and availability
+- **Personal Details** (optional public)
+- **Skills and Services Offered** (e.g., babysitting, tutoring, etc.)
+- **Ratings and Reviews** from both customers and providers
+- **Pricing and Availability** for transparent transactions
 
 ### Booking and Scheduling
-Real-time scheduling with time slots for appointments.
-Reminders and notifications for upcoming bookings.
+- **Real-Time Scheduling**: Users can view available time slots and book services accordingly.
+- **Reminders and Notifications**: Automated reminders and notifications for upcoming bookings.
 
-### Categories of Services
-Services are organized into different categories:
-Babysitting
-Tutoring
-Freelance services
-Language teaching
+### Search Function
+- Users can search for service providers based on the service they need, location, and availability. This search function allows users to find the best match for their requirements without the need for service categories.
 
-### Payment Integration
-Secure payment gateways (e.g., ApplePay, PayPal) will be used for handling transactions between customers and service providers.
-
-### Shared Time Economy Platform
-The core idea is to create a platform where users trade their time and skills rather than exchanging money. This barter-based system encourages community engagement, fosters trust, and allows people to access services they need even if they lack disposable income.
+### Time Credit System
+- **Time Credits**: Instead of traditional payment methods, the platform uses a time credit system. Users can earn time credits for offering services and spend them when hiring other service providers, promoting a barter-based exchange system.
 
 ### Ratings and Reviews
-Users can rate and review service providers based on professionalism, timeliness, and service quality. Service providers will also be able to rate customers.
+- **User Feedback**: Customers and service providers can rate and review each other based on factors like professionalism, service quality, and punctuality.
 
 ### Communication System
-In-platform messaging for communication between customers and providers before booking services.
+- **In-Platform Messaging**: Secure messaging for users to communicate before and after booking services.
 
-
-
+### Notification System
+- **Real-Time Notifications**: Notify users about booking updates, new reviews, and other important events on the platform.
 
 ## Technology Stack
 
 ### Frontend: Swift and SwiftUI
-
-* Swift provides the foundation for app logic and functionality, enabling developers to write clean, efficient, and safe code. Its type safety and performance optimizations make it suitable for both simple and complex applications.
-* SwiftUI allows for a declarative approach to UI design, where developers can define the interface in a more intuitive way. This framework uses a reactive programming model, enabling the UI to automatically update in response to changes in data.
+- **Swift**: Powers the app’s logic and functionality with a focus on performance, type safety, and security.
+- **SwiftUI**: A declarative framework used for building the app’s UI, allowing for a more intuitive and dynamic design.
 
 ### State Management
-* Combine Framework: The Combine framework is employed for state management, allowing for the handling of asynchronous events and the management of data flows between UI components.
+- **Combine Framework**: Used for handling asynchronous data flows and managing state across UI components.
 
 ### Data Persistence
-
-* Core Data: For data persistence, the app utilizes Core Data, Apple's framework for managing local data storage and offline capabilities.
-* Local Data Storage: Core Data provides a robust way to store user data locally on the device, which is essential for applications that require offline access to data.
-* Tracking User Transactions: The app employs Core Data to manage and track user transactions, including time credits earned and spent, service records, and user profiles.
-* Time-Credit Balances: Core Data also helps in maintaining the user's time-credit balances, ensuring that users can easily view and manage their credits for various services.
+- **Core Data**: Manages local data storage, ensuring users’ profiles, bookings, ratings, and transaction data are accessible offline.
+- **Transaction Management**: Tracks time credits, service records, and service provider interactions through Core Data.
 
 ### Navigation
+- **NavigationView**: Facilitates smooth transitions between different views and screens, offering intuitive back navigation and hierarchical structure.
 
-* NavigationView: The app uses NavigationView to manage seamless user navigation and UI transitions across different screens.
-* Seamless Navigation: NavigationView provides a built-in navigation structure that allows users to move between different views and screens within the app effortlessly.
-* UI Transitions: NavigationView handles transitions and back navigation, ensuring that users can easily return to previous screens.
-* Hierarchical Navigation: The navigation structure supports hierarchical navigation patterns, which are common in many applications.
-
+### Notification Service
+- **Push Notifications**: To alert users about new messages, booking reminders, or service availability.
 
 ## Roadmap
+
 ### Phase 1: Initial Planning
-Research similar platforms.
-Define core features and user needs.
+- Research similar platforms and define core features and user needs.
+
 ### Phase 2: Design
-Create wireframes and mockups for the mobile app and website.
-Design database schema.
+- Create wireframes and mockups for mobile and web interfaces.
+- Design the database schema for the app.
+
 ### Phase 3: Development
-Set up the back-end and front-end frameworks.
-Integrate payment gateways.
-Build key features like profiles, booking, and ratings.
+- Build the backend and frontend components.
+- Develop core features: user profiles, booking system, time credit system, and search functionality.
+
 ### Phase 4: Testing
-Conduct internal testing (alpha) and external user testing (beta).
-Gather feedback and iterate on the design.
+- Conduct alpha and beta testing to identify bugs and refine features.
+- Gather user feedback to improve usability.
+
 ### Phase 5: Launch
-Release the platform and initiate marketing strategies.
+- Release the platform and initiate marketing campaigns to grow the user base.
